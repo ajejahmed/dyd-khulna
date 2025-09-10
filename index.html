@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js" class="js">
+</head>
+<body>
+    <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">AJEJ ENTERPRISE</a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </ul>
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1>Hi, I'm <span>AJEJ AHMED RONE</span> <br>Web Developer</h1>
+                <p class="delay-1">I'm a passionate designer and developer creating beautiful, functional digital experiences that make an impact.</p>
+                <div class="hero-btns delay-2">
+                    <a href="#" class="btn btn-primary"><i class="fas fa-download"></i> Download CV</a>
+                    <a href="https://www.youtube.com/" class="btn"><i class="fas fa-play"></i> Watch Video</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="fade-in">About Me</h2>
+            <div class="about-content">
+                <div class="about-text fade-in delay-1">
+                    <p>I'm a multidisciplinary designer with over 5 years of experience creating digital products that are both beautiful and functional. My approach combines aesthetic sensibility with technical expertise to deliver exceptional user experiences.</p>
+                    <p>I believe in the power of design to solve complex problems and create meaningful connections between people and technology.</p>
+                    <div class="skills delay-2">
+                        <h4>Skills & Expertise</h4>
+                        <div class="skills-list">
+                            <button><span class="skill-item">UI/UX Design</span></button>
+                            <button><span class="skill-item">Web Development</span></button>
+                            <button><span class="skill-item">Branding</span></button>
+                            <button><span class="skill-item">Prototyping</span></button>
+                            <button><span class="skill-item">Frontend</span></button>
+                            <button><span class="skill-item">Animation</span></button>
+                            <button><span class="skill-item">Digital Marketing</span></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image fade-in delay-3">
+                    <img src="AJEJ.png" alt="AJEJ-PHOTO">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2 class="fade-in">My Services</h2>
+            <p class="fade-in delay-1">I offer a range of services to help bring your digital vision to life.</p>
+            <div class="services-grid">
+                <div class="service-card fade-in delay-1">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Crafting intuitive interfaces and seamless user experiences that engage and delight your audience.</p>
+                </div>
+                <div class="service-card fade-in delay-2">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Building responsive, performant websites and web applications with clean, maintainable code.</p>
+                </div>
+                <div class="service-card fade-in delay-3">
+                    <div class="service-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>Branding</h3>
+                    <p>Developing cohesive brand identities that communicate your values and resonate with your audience.</p>
+                </div>
+                <div class="service-card fade-in delay-4">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Creating interactive prototypes to test concepts and validate ideas before development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="fade-in">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info fade-in delay-1">
+                    <p>Have a project in mind or want to discuss potential opportunities? I'd love to hear from you!</p>
+                    <p>Feel free to reach out through the form or connect with me on social media.</p>
+                    <div class="social-links">
+                        <a href="https://x.com/ajej_ahmed"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                        <a href="https://github.com/ajejahmed"><i class="fab fa-github"></i></a>
+                        <a href="https://www.facebook.com/AJEJAHMED91"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form fade-in delay-2">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-links fade-in">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <p class="copyright fade-in delay-1">© 2025 AJEJ ENTERPRISE. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
